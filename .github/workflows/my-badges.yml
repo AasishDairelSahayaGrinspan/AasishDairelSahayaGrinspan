@@ -15,4 +15,7 @@ jobs:
       - name: Update My Badges
         run: npx update-my-badges ${{ github.repository_owner }}
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Must be a *classic* PAT (repo + read:user) stored as MY_BADGES_TOKEN.
+          # The runner's default GITHUB_TOKEN can no longer read user repos/stars,
+          # which silently drops badges ("Resource not accessible by integration").
+          GITHUB_TOKEN: ${{ secrets.MY_BADGES_TOKEN }}

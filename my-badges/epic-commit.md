@@ -4,6 +4,8 @@
 
 Commits:
 
+- <a href="https://github.com/AasishDairelSahayaGrinspan/turbo-boost-switcher-helper/commit/c0fb5a26c6faa567cb0cd2a6bf83625954beeb2c">c0fb5a2</a>
+- <a href="https://github.com/AasishDairelSahayaGrinspan/turbo-boost-switcher-helper/commit/550796c4f1cee435ecf4b3bae735128efe2c8536">550796c</a>
 - <a href="https://github.com/AasishDairelSahayaGrinspan/chat_cli/commit/2d1966d1c7d2bce1761f7b9104737d68bf7da82d">2d1966d</a>
 - <a href="https://github.com/AasishDairelSahayaGrinspan/chat_cli/commit/c7923055b9456af6a3784fa36169556509a09ab0">c792305</a>
 - <a href="https://github.com/AasishDairelSahayaGrinspan/chat_cli/commit/2e4362a46ef073ed35c993c1a45d0647aeb38464">2e4362a</a>

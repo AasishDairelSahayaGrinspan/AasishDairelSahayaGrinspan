@@ -4,7 +4,7 @@
 
 Commits:
 
-- <a href="https://github.com/AasishDairelSahayaGrinspan/EVE_backend/commit/89005be1e58275742e62562d2f16caa30b28d569">89005be</a>: chore: project setup, config, db session, logging
+- <a href="https://github.com/AasishDairelSahayaGrinspan/skillforge/commit/b02a0a44c5fd86655a16098e2c759fc2eed2bd52">b02a0a4</a>: chore: remove copy-link bar from AI prompt modal
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>

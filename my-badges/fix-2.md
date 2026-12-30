@@ -4,14 +4,8 @@
 
 Commits:
 
-- <a href="https://github.com/AasishDairelSahayaGrinspan/CodeMentor/commit/121adb55cfcbc7b22a8d542cfbda634926db7e4a">121adb5</a>: Fix GitHub Actions test step failure
-- Allow test step to continue even when no tests are defined
-- Prevent deployment failure due to missing test suite
-- <a href="https://github.com/AasishDairelSahayaGrinspan/CodeMentor/commit/00d8e494eb8e6721df13eb7a829cb499cbf6262a">00d8e49</a>: Fix GitHub Actions workflow for Azure deployment
-- Run npm install in learning-tutor-backend directory
-- Change Node.js version to 18.x to match Azure
-- Deploy from backend directory instead of root
-- Fix ENOENT error when package.json not found in root
+- <a href="https://github.com/AasishDairelSahayaGrinspan/harbor-pro/commit/3866f2da66ef2c9a5d3b8446eeaf4e6e82aa7c26">3866f2d</a>: fix: archive single files without parent dir wrapper in compress_items
+- <a href="https://github.com/AasishDairelSahayaGrinspan/harbor-pro/commit/836ea4bf399e0148b45c80d9122962c29b8f92ee">836ea4b</a>: fix: make should_skip_pseudo_fs pub for finder module
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>

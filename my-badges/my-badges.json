@@ -66,7 +66,7 @@
     "id": "favorite-word",
     "tier": 0,
     "desc": "My favorite word is \"add\".",
-    "body": "My favorite commit message words are:\n\n1. add (used 106 times)\n2. build (used 54 times)\n3. update (used 48 times)\n4. co-authored-by: (used 42 times)\n5. azure (used 42 times)",
+    "body": "My favorite commit message words are:\n\n1. add (used 109 times)\n2. build (used 55 times)\n3. update (used 48 times)\n4. co-authored-by: (used 42 times)\n5. azure (used 42 times)",
     "image": "https://my-badges.github.io/my-badges/favorite-word.png"
   },
   {
@@ -80,7 +80,7 @@
     "id": "fix-2",
     "tier": 1,
     "desc": "I did 2 sequential fixes.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/AasishDairelSahayaGrinspan/CodeMentor/commit/121adb55cfcbc7b22a8d542cfbda634926db7e4a\">121adb5</a>: Fix GitHub Actions test step failure\n- Allow test step to continue even when no tests are defined\n- Prevent deployment failure due to missing test suite\n- <a href=\"https://github.com/AasishDairelSahayaGrinspan/CodeMentor/commit/00d8e494eb8e6721df13eb7a829cb499cbf6262a\">00d8e49</a>: Fix GitHub Actions workflow for Azure deployment\n- Run npm install in learning-tutor-backend directory\n- Change Node.js version to 18.x to match Azure\n- Deploy from backend directory instead of root\n- Fix ENOENT error when package.json not found in root",
+    "body": "Commits:\n\n- <a href=\"https://github.com/AasishDairelSahayaGrinspan/harbor-pro/commit/3866f2da66ef2c9a5d3b8446eeaf4e6e82aa7c26\">3866f2d</a>: fix: archive single files without parent dir wrapper in compress_items\n- <a href=\"https://github.com/AasishDairelSahayaGrinspan/harbor-pro/commit/836ea4bf399e0148b45c80d9122962c29b8f92ee\">836ea4b</a>: fix: make should_skip_pseudo_fs pub for finder module",
     "image": "https://my-badges.github.io/my-badges/fix-2.png"
   },
   {

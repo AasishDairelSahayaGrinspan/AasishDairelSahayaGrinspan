@@ -4,12 +4,12 @@
 
 Commits:
 
-- <a href="https://github.com/AasishDairelSahayaGrinspan/CodeMentor/commit/548da417c3c37f33d494992b8f953aab4bc7b9c3">548da41</a>: fix: switch to Piston API for remote code execution to support deployed environment
-- <a href="https://github.com/AasishDairelSahayaGrinspan/CodeMentor/commit/1c0da7748458db456185350a76e79e76cbb84356">1c0da77</a>: fix: force run code button position with important flags
-- <a href="https://github.com/AasishDairelSahayaGrinspan/CodeMentor/commit/c7e955dd023836ec03cd10dd74fb07ed2cbf5d25">c7e955d</a>: fix: hard reset of layout css with important flags
-- <a href="https://github.com/AasishDairelSahayaGrinspan/CodeMentor/commit/611b435fa9d276049a8ad895594b995a06d7dbe3">611b435</a>: fix: restore align-items stretch to fix collapsed sidebar
-- <a href="https://github.com/AasishDairelSahayaGrinspan/CodeMentor/commit/5bc647e4fbd913ac20139a8146494be799996ebd">5bc647e</a>: fix: complete layout overhaul with proper flexbox for both panels
-- <a href="https://github.com/AasishDairelSahayaGrinspan/CodeMentor/commit/ddba41694fc6df4aafc322adeaccbe4070162f04">ddba416</a>: fix: remove 400px media query override causing sidebar height issue
+- <a href="https://github.com/AasishDairelSahayaGrinspan/harbor-pro/commit/0f6787002850588b33f5569573782fd821cf4ba8">0f67870</a>: fix(wave-15): harden cleaner dedup, tilde rules, open-handle dedup, and Bin installer guards
+- <a href="https://github.com/AasishDairelSahayaGrinspan/harbor-pro/commit/cb8ebc6a3122c1cd537956c5f992c0e720b59345">cb8ebc6</a>: fix(wave-14): harden protected destination guards, thumbnail/SQLite checks, DMG unmount, and workspace polish
+- <a href="https://github.com/AasishDairelSahayaGrinspan/harbor-pro/commit/c4a3834a4399cab4a74d28ce761d1bee8754d8a7">c4a3834</a>: fix(wave-13): harden Bin collision tracking, safe app uninstall, macOS open checks, and UI polish
+- <a href="https://github.com/AasishDairelSahayaGrinspan/harbor-pro/commit/f4284339d0f05a617bd7f60e5dfb977702e2ad1e">f428433</a>: fix(wave-12): harden Finder Bin guards, column race, gallery preview, and Duplicates Undo
+- <a href="https://github.com/AasishDairelSahayaGrinspan/harbor-pro/commit/24aa2e6ecece5be221d22de22f57f4c815121dea">24aa2e6</a>: fix(wave-11): pass case_insensitive in RenameRule::Regex test cases
+- <a href="https://github.com/AasishDairelSahayaGrinspan/harbor-pro/commit/1ae732ce5bd6b843043a71e9a8c718608964503e">1ae732c</a>: fix(wave-11): harden batch rename, archive extraction, image preview, and scanner categorization
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>

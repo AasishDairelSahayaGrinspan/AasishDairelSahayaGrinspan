@@ -4,7 +4,7 @@
 
 Commits:
 
-- <a href="https://github.com/AasishDairelSahayaGrinspan/skillforge/commit/b02a0a44c5fd86655a16098e2c759fc2eed2bd52">b02a0a4</a>: chore: remove copy-link bar from AI prompt modal
+- <a href="https://github.com/AasishDairelSahayaGrinspan/harbor-pro/commit/685f9bef7b99f2bf9d4ba158eede9ac898e45513">685f9be</a>: chore(wave-6): harden archive extraction & binary preview, use boot volume name & Go To recents
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
